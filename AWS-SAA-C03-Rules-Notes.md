@@ -37,3 +37,4 @@
 <!-- Start adding your daily entries below this line -->
 
 ## 2026-07-19 —
+Rule: Never use long-term IAM user credentials inside AWS services. Use IAM Roles instead.
