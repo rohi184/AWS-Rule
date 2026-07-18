@@ -42,6 +42,7 @@
 | **Amazon GuardDuty**    | Detects threats and suspicious behavior                              |
 | **Amazon Inspector**    | Finds software vulnerabilities                                       |
 | **Network ACL**         | Basic subnet-level IP filtering                                      |
+
 3)
 | **AWS Service**          | **What it Does**                                               | **When to Use (Exam Clue)**                                      | **Can Block Traffic?**     | **Layer**                          |
 | ------------------------ | -------------------------------------------------------------- | ---------------------------------------------------------------- | -------------------------- | ---------------------------------- |
