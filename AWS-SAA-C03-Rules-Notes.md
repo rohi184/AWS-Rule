@@ -25,16 +25,20 @@
 
 ---
 
-## 2026-07-18 — Example entries (delete once you start)
 
-- **Keyword:** "least operational overhead" → **Rule:** favor managed/serverless (S3, Lambda, DynamoDB, Fargate) over self-managed EC2/EBS solutions.
-- **Keyword:** "strongly consistent read" → **Rule:** DynamoDB supports it; S3 is strongly consistent for all operations since Dec 2020.
-- **Keyword:** "cross-region, low latency read replica" → **Rule:** Aurora Global Database, not standard cross-region read replica.
-- Gotcha: NAT Gateway is AZ-scoped — deploy one per AZ for HA, not one for the whole VPC.
 
 ---
 
 <!-- Start adding your daily entries below this line -->
 
-## 2026-07-19 —
+## 2026-07-18 —
 Rule: Never use long-term IAM user credentials inside AWS services. Use IAM Roles instead.
+| Service                 | Purpose                                                              |
+| ----------------------- | -------------------------------------------------------------------- |
+| **AWS WAF**             | Filters HTTP/HTTPS traffic, rate limiting, blocks malicious requests |
+| **AWS Shield Standard** | Automatic protection against common DDoS attacks                     |
+| **AWS Shield Advanced** | Enhanced DDoS protection for critical applications                   |
+| **Amazon GuardDuty**    | Detects threats and suspicious behavior                              |
+| **Amazon Inspector**    | Finds software vulnerabilities                                       |
+| **Network ACL**         | Basic subnet-level IP filtering                                      |
+
