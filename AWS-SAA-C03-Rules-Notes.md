@@ -33,6 +33,7 @@
 
 ## 2026-07-18 —
 1) Rule: Never use long-term IAM user credentials inside AWS services. Use IAM Roles instead.
+
 2) Security Rule:
 | Service                 | Purpose                                                              |
 | ----------------------- | -------------------------------------------------------------------- |
