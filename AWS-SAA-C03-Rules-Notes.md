@@ -34,7 +34,6 @@
 ## 2026-07-18 —
 1) Rule: Never use long-term IAM user credentials inside AWS services. Use IAM Roles instead.
 
-2) Security Rule:
 | Service                 | Purpose                                                              |
 | ----------------------- | -------------------------------------------------------------------- |
 | **AWS WAF**             | Filters HTTP/HTTPS traffic, rate limiting, blocks malicious requests |
@@ -43,6 +42,7 @@
 | **Amazon GuardDuty**    | Detects threats and suspicious behavior                              |
 | **Amazon Inspector**    | Finds software vulnerabilities                                       |
 | **Network ACL**         | Basic subnet-level IP filtering                                      |
+
 
 3)
 | **AWS Service**          | **What it Does**                                               | **When to Use (Exam Clue)**                                      | **Can Block Traffic?**     | **Layer**                          |
